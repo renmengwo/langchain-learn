@@ -4,5 +4,25 @@
 		"@langchain/openai": "^1.4.5",
 		"langchain": "^1.4.0",
 		"zod": "^4.4.3"
-	}
+	},
+	"name": "langchain-learn",
+	"version": "1.0.0",
+	"description": "langchain学习",
+	"main": "index.js",
+	"devDependencies": {},
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/renmengwo/langchain-learn.git"
+	},
+	"keywords": ["langchain"],
+	"author": "renmengwo",
+	"license": "ISC",
+	"type": "module",
+	"bugs": {
+		"url": "https://github.com/renmengwo/langchain-learn/issues"
+	},
+	"homepage": "https://github.com/renmengwo/langchain-learn#readme"
 }
