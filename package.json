@@ -9,15 +9,36 @@
 	"version": "1.0.0",
 	"description": "langchain学习",
 	"main": "index.js",
-	"devDependencies": {},
+	"devDependencies": {
+		"@eslint/js": "^10.0.1",
+		"@types/node": "^25.7.0",
+		"eslint": "^10.3.0",
+		"eslint-config-prettier": "^10.1.8",
+		"prettier": "^3.8.3",
+		"tsx": "^4.21.0",
+		"typescript": "^6.0.3",
+		"typescript-eslint": "^8.59.3"
+	},
 	"scripts": {
-		"test": "echo \"Error: no test specified\" && exit 1"
+		"dev": "tsx src/index.ts",
+		"dev:watch": "tsx watch src/index.ts",
+		"build": "tsc",
+		"build:clean": "rm -rf dist && tsc",
+		"start": "node dist/index.js",
+		"lint": "eslint .",
+		"lint:fix": "eslint . --fix",
+		"format": "prettier --write \"src/**/*.ts\"",
+		"format:check": "prettier --check \"src/**/*.ts\"",
+		"typecheck": "tsc --noEmit"
+
 	},
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/renmengwo/langchain-learn.git"
 	},
-	"keywords": ["langchain"],
+	"keywords": [
+		"langchain"
+	],
 	"author": "renmengwo",
 	"license": "ISC",
 	"type": "module",
